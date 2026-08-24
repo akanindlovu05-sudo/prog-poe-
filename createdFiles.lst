@@ -1,0 +1,8 @@
+hospital\Ward.class
+hospital\Inpatient.class
+hospital\Main.class
+hospital\HospitalService.class
+hospital\Patient.class
+hospital\HospitalService$AllocationResult.class
+hospital\Main$1.class
+hospital\PatientCategory.class
